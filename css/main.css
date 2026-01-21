@@ -1,0 +1,454 @@
+@import url("https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Mulish", sans-serif;
+}
+
+.container {
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 30px;
+}
+
+.nav .left-sp,
+.foot .left-sp {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #458ff6;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  color: #fff;
+  font-weight: 700;
+}
+
+.nav .right ul {
+  display: flex;
+  list-style: none;
+}
+
+.nav .right ul li a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.nav .right ul li .active {
+  color: black;
+}
+
+.fSec,
+.tSec,
+.kSec {
+  display: flex;
+  align-items: center;
+  padding: 100px 0;
+  justify-content: space-between;
+}
+
+.fSec .left,
+.tSec .left,
+.kSec .left {
+  width: 40%;
+}
+
+.fSec .left h2,
+.tSec .left h2,
+.kSec .left h2 {
+  margin: 20px 0;
+  font-size: 45px;
+}
+
+.fSec .left p,
+.tSec .left p,
+.kSec .left p {
+  margin: 20px 0;
+  font-size: 20px;
+  color: rgba(0, 0, 0, 0.5);
+  line-height: 1.4;
+}
+
+.fSec .left button,
+.tSec .left button,
+.kSec .left button {
+  padding: 15px 30px;
+  border-radius: 50px;
+  border: none;
+  color: #fff;
+  background-color: #458ff6;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tSec .left button,
+.kSec .left button {
+  background-color: #fff;
+  color: #458ff6;
+  border: 1px solid #458ff6;
+}
+
+.fSec .right img,
+.tSec .right img,
+.kSec .right img {
+  width: 450px;
+}
+
+.sSec {
+  padding: 100px 0;
+}
+
+.sSec .info {
+  text-align: center;
+}
+
+.spacial {
+  font-size: 45px;
+  padding-bottom: 30px;
+  position: relative;
+}
+
+.spacial::after {
+  content: " ";
+  width: 60px;
+  height: 2px;
+  background-color: #000;
+  position: absolute;
+  bottom: 20%;
+  right: 50%;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+.tSec .spacial::after,
+.kSec .spacial::after {
+  left: 7%;
+  bottom: 10%;
+}
+
+.sSec .info p {
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.sSec .col {
+  display: flex;
+  align-items: center;
+  margin: 30px 0;
+}
+
+.sSec .col .box {
+  background-color: #fff;
+  box-shadow: 0 0 10px #00000027;
+  border-radius: 10px;
+  padding: 10px 15px;
+  margin: 40px 20px 0;
+  transition: 0.2s ease;
+}
+
+.sSec .col .box:hover {
+  transform: translateY(-10px);
+}
+.sSec .col .box .image {
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+
+.sSec .col .box .image img {
+  height: 50px;
+}
+
+.sSec .col .box p {
+  margin: 15px 0;
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.sSec button,
+.oSec button {
+  padding: 15px 30px;
+  border-radius: 50px;
+  color: #458ff6;
+  background-color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  border: 1px solid #458ff6;
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+.lSec,
+.oSec {
+  padding: 100px 0;
+}
+
+.lSec .content {
+  padding: 80px;
+  background-image: linear-gradient(#67c3f3, #5a98f2);
+  border-radius: 25px;
+  color: #fff;
+}
+
+.lSec .content h2,
+.oSec h2 {
+  text-align: center;
+}
+
+.lSec .content .spacial::after {
+  background-color: #fff;
+}
+
+.lSec .content .cont,
+.lSec .content .cont .left {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.lSec .cont .left .image {
+  width: 100px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid #fff;
+  margin-right: 25px;
+}
+
+.lSec .cont p {
+  color: rgb(255, 255, 255, 0.7);
+}
+
+.lSec .cont .left .image img {
+  width: 100%;
+}
+
+.lSec .cont .left .info h3 {
+  margin-bottom: 10px;
+  font-size: 25x;
+}
+
+.lSec .content .cont .right {
+  width: 40%;
+}
+
+.lSec .bolt {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  align-items: center;
+  position: relative;
+  font-size: large;
+}
+
+.bolt::after {
+  content: "\f061";
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  font-size: large;
+  position: absolute;
+  color: #5a98f2;
+  right: 35%;
+}
+
+.bolt::before {
+  content: "\f060";
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  position: absolute;
+  color: #67c3f3;
+  left: 35%;
+}
+
+.lSec .bolt span {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background-color: #67c3f3;
+  border-radius: 50%;
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+.lSec .bolt .activeBolt {
+  background-color: #5a98f2;
+}
+
+.oSec .cont {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 50px 0;
+  z-index: 11111;
+}
+
+.oSec .cont .box {
+  border-radius: 25px;
+  overflow: hidden;
+  margin-right: 20px;
+  z-index: 11111;
+  box-shadow: 0 0 10px #00000027;
+}
+
+.oSec .cont .box .info {
+  padding: 20px;
+}
+
+.oSec .cont .box .info h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.oSec .cont .box .info p {
+  color: rgba(0, 0, 0, 0.5);
+  margin-bottom: 20px;
+  line-height: 1.7;
+}
+
+.oSec .cont .box .info a {
+  text-decoration: none;
+  color: #458ff6;
+}
+
+.oSec .cont .box .info a span {
+  margin-right: 7px;
+}
+
+.oSec .cont .image img {
+  width: 100%;
+}
+
+.foot {
+  background-image: linear-gradient(#67c3f3, #5a98f2);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 70px;
+  color: #fff;
+}
+
+.foot .left-sp {
+  color: #5a98f2;
+  background-color: #fff;
+}
+
+.foot .box:first-child {
+  width: 30%;
+}
+
+.foot .box:first-child p {
+  color: rgb(255, 255, 255, 0.7);
+  margin-bottom: 25px;
+}
+
+.foot .box h3 {
+  margin-bottom: 25px;
+}
+
+.foot .box ul {
+  list-style: none;
+  text-align: left;
+  padding: 0;
+}
+
+.foot .box ul li {
+  display: block;
+  margin-bottom: 15px;
+  text-align: left;
+  width: 100%;
+  color: rgb(255, 255, 255, 0.7);
+}
+
+.fSec,
+.tSec,
+.foot,
+.oSec .cont,
+.oSec,
+.lSec,
+.sSec {
+  position: relative;
+}
+
+.pos,
+.oSec .pos-2,
+.lSec .pos,
+.sSec .pos {
+  position: absolute;
+  width: 80px;
+}
+
+.fSec .pos {
+  top: 10%;
+  left: -12%;
+}
+
+.tSec .pos {
+  bottom: 10%;
+  right: -12%;
+}
+
+.foot .pos {
+  bottom: 0;
+  left: 0;
+  width: 80px;
+}
+
+.oSec .cont .pos {
+  left: -30px;
+  top: -10%;
+  z-index: -1;
+}
+
+.oSec .pos-2 {
+  bottom: -15px;
+  right: 0;
+  z-index: -1;
+}
+
+.oSec .pos-3 {
+  position: absolute;
+  z-index: -10;
+  right: -10%;
+  top: 10%;
+  height: 10px;
+}
+
+.pos img,
+.pos-2 img,
+.sSec .pos-1 {
+  width: 100%;
+}
+
+.lSec .pos {
+  bottom: 30%;
+  left: -55px;
+  z-index: -1;
+}
+
+.kSec button span {
+  margin-right: 10px;
+}
+
+.sSec .pos {
+  right: 0;
+  z-index: -1;
+}
+
+.sSec .pos-1 {
+  position: absolute;
+  z-index: -1;
+  left: -15%;
+  bottom: 20%;
+  width: 700px;
+  height: 500px;
+  overflow: hidden;
+}
